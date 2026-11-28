@@ -483,7 +483,7 @@ export default function Mp() {
           </div> */}
           <div className="artist-image image-container ">
             <figure>
-              <a target="_blank" rel="noopener noreferrer" href="/artists/popular-artist-onlick-shawn-mendes.html"><img className="image-hover" id="artist-img-3" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0K1gYWZ6sn5CeBj6XjI3AWGra327CiCzAwA&usqp=CAU" />
+              <a target="_blank" rel="noopener noreferrer" href="/artists/popular-artist-onlick-shawn-mendes.html"><img className="image-hover" id="artist-img-3" src="https://upload.wikimedia.org/wikipedia/commons/f/f8/191125_Shawn_Mendes_at_the_2019_American_Music_Awards_%28cropped%29.png" alt="Shawn Mendes" title="Photo: Cosmopolitan UK, CC BY 3.0 (Wikimedia Commons)" onError={(e) => { e.currentTarget.onerror = null; e.currentTarget.src = require("./Images/illuminate.jpg"); }} />
                 <div className="play-hover">
                   <i className="fas fa-play" />
                 </div>	
