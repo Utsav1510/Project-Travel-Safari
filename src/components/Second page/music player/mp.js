@@ -1,4 +1,5 @@
 import React from 'react'
+import './majorProject.css';
 
 export default function Mp() {
     function show() {
@@ -10,13 +11,13 @@ export default function Mp() {
         }
       }
   return (
-    <div >
+    <div className="music-page">
   {/*################ HEADER ########################  */}
 
   <audio className="video" loop unmuted autoPlay poster=''>
             <source src={require('./Yummy.mp3')}  type="audio/mp3"></source>
         </audio>
-  <div className="header-container display-flex" style={require('./majorProject.css')}>
+  <div className="header-container display-flex">
     
   
     <div className="header-logo-container display-flex">

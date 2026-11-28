@@ -1,45 +1,46 @@
-h1 {
+.feedback-page h1 {
     text-align: center;
     text-decoration: underline;
     color: red;
 }
 
-body{
+.feedback-page {
     background-color: white!important;
+    min-height: 100vh;
 }
-.allc{
+.feedback-page .allc {
     border:2px solid black;
 }
-#feedback {
+.feedback-page #feedback {
    
    
 }
 
-.container {
+.feedback-page .container {
    
    
 }
 
-#c2 {
+.feedback-page #c2 {
     margin-left: 10%
 }
 
-#c1 {
+.feedback-page #c1 {
     margin-left: 10%
 }
 
-#c3 {
+.feedback-page #c3 {
     margin-left: 10%
 }
 
-.mb-3name {
+.feedback-page .mb-3name {
     display: flex;
 }
 
-.first {
+.feedback-page .first {
     margin-left: 2%;
 }
 
-.last {
+.feedback-page .last {
     margin-left: 2%;
 }

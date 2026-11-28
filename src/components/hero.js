@@ -4,7 +4,7 @@ export default function HI() {
   return (
     <> 
     <div className='hero'  data-aos="zoom-in" data-aos-duration="1500">
-        <video className="video" loop muted autoPlay poster=''>
+        <video className="video" loop muted autoPlay playsInline>
             <source src={require('../assets/video.mp4')}  type="video/mp4"></source>
         </video>
       

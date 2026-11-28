@@ -449,3 +449,28 @@ u{
   padding-bottom:100px;
   border-bottom: 2px dotted white;
 }
+/* Homepage layout: preserve the original video and yellow-on-charcoal theme. */
+.navbar .yo { margin: 0 !important; max-width: none; width: 100%; padding: 0 16px; }
+.navbar .container-fluid { margin: 0 !important; gap: 12px; flex-wrap: wrap; }
+.navbar #logo { position: static !important; display: flex; align-items: center; margin: 0; }
+.navbar #logo img { max-width: 140px; height: auto; }
+.navbar #logoH { display: none; }
+.navbar .navbar-nav { gap: clamp(4px, 1vw, 20px); align-items: center; }
+.navbar .navbar-nav .nav-item { margin: 0; }
+.navbar .nav-link { width: auto; margin: 0; padding: 8px !important; white-space: nowrap; color: rgb(255, 238, 3); font-size: 1rem !important; }
+.navbar .align-items-right { margin: 0 0 0 12px; }
+.navbar .navbar-toggler { position: static; }
+.hero .content { color: white; text-shadow: 0 2px 12px #000; font-size: clamp(1.5rem, 3vw, 3rem); padding: 0 20px; transform: translateY(-50%); }
+.hero .video { filter: brightness(.75); }
+.middle { display: flex; flex-wrap: wrap; gap: 24px; padding: 30px 4% 70px; margin-top: 0; }
+.middle > form, .middle > .review { flex: 1 1 340px; min-width: 0; }
+.middle .header { width: 100%; margin: 0; }
+.middle .form, .middle .review { margin: 0; }
+.middle .review .carousel-inner { margin: 0; }
+@media (max-width: 991.98px) {
+  .navbar { height: auto; min-height: 80px; }
+  .navbar .navbar-collapse { background: #212529; padding: 12px; }
+  .navbar .navbar-nav { align-items: flex-start; }
+  .navbar .align-items-right { margin: 8px; }
+  .middle { padding: 24px 16px 60px; }
+}

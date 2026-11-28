@@ -27,20 +27,20 @@ export default function Header() {
             <div id="emailHelp" className="form-text">We'll never share your email with anyone else.</div>
           </div>
           <div className="mb-3"data-aos="fade-up"  data-aos-delay="300" data-aos-duration="1200">
-            <label htmlFor="exampleInputPassword1" className="form-label">Name</label>
-            <input type="password" className="form-control" id="exampleInputPassword1" />
+            <label htmlFor="travellerName" className="form-label">Name</label>
+            <input type="text" className="form-control" id="travellerName" />
           </div>
           <div className="mb-3"data-aos="fade-up"  data-aos-delay="300" data-aos-duration="1200">
-            <label htmlFor="exampleInputPassword1" className="form-label">Moblie Number</label>
-            <input type="password" className="form-control" id="exampleInputPassword1" />
+            <label htmlFor="travellerPhone" className="form-label">Mobile Number</label>
+            <input type="tel" className="form-control" id="travellerPhone" />
           </div>
           <div className="mb-3"data-aos="fade-up"  data-aos-delay="300" data-aos-duration="1200">
-            <label htmlFor="exampleInputPassword1" className="form-label">Location</label>
-            <input type="password" className="form-control" id="exampleInputPassword1" />
+            <label htmlFor="travellerLocation" className="form-label">Location</label>
+            <input type="text" className="form-control" id="travellerLocation" />
           </div>
           
           <Link to="/second" >
-                     <button type="button" onClick="routePath()" class="btn btn-warning btn-rounded">Submit</button>
+                     <button type="button" className="btn btn-warning btn-rounded">Submit</button>
           </Link>
             
        

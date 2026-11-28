@@ -1,8 +1,9 @@
 import React from 'react'
+import './feedback.css';
 
 export default function feedbackform() {
   return (
-<div class="container allc" id="feedback" style={require('./feedback.css')}>
+<div class="container allc" id="feedback">
         <div className="container_! " id="feedback">
             <h1>Feedback Form</h1>
             <h4>We would like to hear your thoughts , concerns, suggestions or problems with anytjing so we can improve!

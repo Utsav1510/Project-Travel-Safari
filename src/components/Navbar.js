@@ -19,68 +19,68 @@ export default function Navbar() {
         <div className="collapse navbar-collapse justify-content-around" id="navbarSupportedContent">
           <ul className="navbar-nav  ">
             <li className="nav-item homel">
-              <a className="nav-link " aria-current="page" href="#"><Link to="/"className=' Link2'  >Home</Link></a>
+              <Link to="/" className="nav-link Link2">Home</Link>
             </li>
             <li className="nav-item" id="hover">
-              <a className="nav-link" href="#"><Link className=' Link2'  to="/second">Destination Digging</Link></a>
+              <Link className="nav-link Link2" to="/second">Destination Digging</Link>
             </li>
             <li className="nav-item">
-              <a className="nav-link" href="#"><Link className=' Link2'  to="/music">Music Player</Link></a>
+              <Link className="nav-link Link2" to="/music">Music Player</Link>
             </li>
             <li className="nav-item">
-              <a className="nav-link" href="https://www.booking.com/"><Link className=' Link2'  to="/">Bookings </Link></a>
+              <a className="nav-link Link2" href="https://www.booking.com/">Bookings</a>
             </li>
             <li className="nav-item">
               <a className="nav-link" href="#Footer">Contact Us</a>
             </li>
             <li className="nav-item">
-              <a className="nav-link" href="#"><Link className=' Link2'  to="/">Feedback</Link></a>
+              <Link className="nav-link Link2" to="/feedback">Feedback</Link>
             </li>
           </ul>
 
 
         
-    <div class="d-flex align-items-right">
+    <div className="d-flex align-items-right">
 
    
 
      
-      <div class="dropdown">
+      <div className="dropdown">
         <a
-          class="text-reset me-3 dropdown-toggle hidden-arrow"
+          className="text-reset me-3 dropdown-toggle hidden-arrow"
           href="#"
           id="navbarDropdownMenuLink"
           role="button"
-          data-mdb-toggle="dropdown"
+          data-bs-toggle="dropdown"
           aria-expanded="false"
         >
-          <i class="fas fa-bell"></i>
-          <span class="badge rounded-pill badge-notification bg-danger">1</span>
+          <i className="fas fa-bell"></i>
+          <span className="badge rounded-pill badge-notification bg-danger">1</span>
         </a>
        
         
        
       </div>
      
-      <div class="dropdown">
+      <div className="dropdown">
         <a
-          class="dropdown-toggle d-flex align-items-center hidden-arrow"
+          className="dropdown-toggle d-flex align-items-center hidden-arrow"
           href="#"
           id="navbarDropdownMenuAvatar"
           role="button"
-          data-mdb-toggle="dropdown"
+          data-bs-toggle="dropdown"
           aria-expanded="false"
         >
           <img
             src="https://mdbcdn.b-cdn.net/img/new/avatars/2.webp"
-            class="rounded-circle"
+            className="rounded-circle"
             height="40"
             alt="Black and White Portrait of a Man"
             loading="lazy"
           />
         </a>
         <ul
-          class="dropdown-menu dropdown-menu-end"
+          className="dropdown-menu dropdown-menu-end"
           aria-labelledby="navbarDropdownMenuAvatar"
         >
           
