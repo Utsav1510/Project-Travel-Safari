@@ -117,19 +117,7 @@
 }
 
 /*######### PLAY icon ###########*/
-.music-page #play-hover {
-	
-	top:-200px;
-	position:fixed !important ;
-	margin-bottom: -96px;
-	z-index:1;
-	font-size:4rem !important;
-	color:rgba(251,251,251,0);
-	text-shadow:none !important;
-	
-	
-	
-}
+
 .music-page figure {
 	position:relative;
 }
@@ -140,19 +128,8 @@
 	
 }
 
-.music-page .image-container:hover #play-hover {
-	position:relative !important;
-	opacity:1 !important;
-	color:white !important;
-}
-.music-page .image-container:hover .image-hover {
-	transform:scale(1.2) !important;
-	box-shadow: 0px 0px 30px white !important;
-	position:relative !important;
-	z-index:1 !important;
-	opacity:0.85 !important;
 
-}
+
 /*############### HEADER ###########################*/
 .music-page .header-container {
 	position:relative;
@@ -858,3 +835,41 @@
 	width:100%;
 	
 }
+
+/* Music header and controls: no viewport-relative hover icons. */
+.music-page { zoom: 1; box-sizing: border-box; }
+.music-page .header-container { position: sticky !important; top: 0; z-index: 30; width: 100%; box-sizing: border-box; display: flex; align-items: center; flex-wrap: wrap; gap: 12px 24px; padding: 12px 16px; background: rgba(20,55,125,.96); }
+.music-page .header-logo-container { margin: 0; flex-shrink: 0; font-size: 1.25rem; line-height: 1.15; }
+.music-page .logo-conatiner { font-size: 2.4rem; }
+.music-page #favourites { margin: 0; font-size: 1rem; animation: none; }
+.music-page #links { display: flex; flex: 1 1 280px; min-width: 0; width: auto; height: auto; border: 0; margin: 0; }
+.music-page .music-nav-scroll { width: 100%; overflow-x: auto; }
+.music-page .ul-header-links { display: flex; gap: 16px; padding: 0; margin: 0; list-style: none; width: max-content; }
+.music-page .ul-header-links li { margin: 0; height: auto; font-size: .95rem; white-space: nowrap; }
+.music-page .header-right { width: auto; margin: 0; gap: 12px; flex: 0 1 auto; }
+.music-page .header-right > div { margin: 0; }
+.music-page .search-bar { width: clamp(140px, 16vw, 240px); padding: 8px; }
+.music-page .search-bar form { align-items: center; gap: 8px; }
+.music-page .search-bar form > div:nth-child(2) { flex: 1; min-width: 0; }
+.music-page input[type="search"] { width: 100%; font-size: 1rem; margin: 0; }
+.music-page .microphone { margin: 0; }
+.music-page .login-image a > img { width: 44px; height: 44px; }
+.music-page .notification-bell { font-size: 1.4rem; }
+.music-page .main-body { margin-top: 24px; min-width: 0; }
+.music-page a:has(> .play-hover) { display: inline-block; position: relative; line-height: 0; }
+.music-page .play-hover { position: absolute; inset: 0; display: grid; place-items: center; opacity: 0; pointer-events: none; z-index: 2; color: white; text-shadow: 0 2px 12px #000; transition: opacity .2s ease; font-size: 2.4rem; }
+.music-page .play-hover i { display: grid; place-items: center; width: 64px; height: 64px; border-radius: 50%; background: rgba(0,0,0,.68); padding-left: 5px; }
+.music-page a:hover > .play-hover, .music-page a:focus-visible > .play-hover { opacity: 1; }
+.music-page a:has(> .play-hover):hover > img, .music-page a:has(> .play-hover):focus-visible > img { filter: brightness(.78); transform: scale(1.06); box-shadow: 0 0 20px rgba(255,255,255,.55); }
+.music-page #artists { gap: 24px; align-items: flex-start; }
+.music-page #artists .artist-image { width: clamp(140px, 16vw, 250px); flex: 0 0 auto; }
+.music-page #artists figure { width: 100%; margin: 0; text-align: center; }
+.music-page #artists figure a { display: block; width: 100%; }
+.music-page #artists a > img { display: block; width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; margin: 0; }
+.music-page #artists figcaption { margin: 12px 0 0; text-align: center; font-size: 1rem; }
+.music-page .menu-popular-releases-content { top: 100%; right: 0; left: auto; width: 230px; max-width: 80vw; border-radius: 8px; z-index: 20; overflow: hidden; }
+.music-page .menu-popular-releases:hover .menu-popular-releases-content, .music-page .menu-popular-releases:focus-within .menu-popular-releases-content { display: block; }
+.music-page .ul-menu-popular-releases a li { font-size: .95rem; gap: 12px; }
+.music-page .ul-logo-container { margin: 0 0 0 12px; font-size: 1.15rem; width: 22px; text-align: center; }
+@media (max-width: 1500px) { .music-page .main-body { width: 100%; } }
+@media (max-width: 800px) { .music-page .header-container { gap: 10px; } .music-page #links { order: 4; flex-basis: 100%; } .music-page .search-bar { display: none; } .music-page .header-right { margin-left: auto; } .music-page #artists .artist-image { width: min(42vw, 200px); } }

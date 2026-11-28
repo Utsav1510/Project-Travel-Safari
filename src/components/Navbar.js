@@ -1,96 +1,31 @@
-import React from 'react'
-import { Link } from 'react-router-dom'
+import React, { useState } from 'react';
+import { Link, useLocation } from 'react-router-dom';
+
 export default function Navbar() {
+  const [open, setOpen] = useState(false);
+  const { pathname } = useLocation();
+  const close = () => setOpen(false);
   return (
-  <nav className=" navbar navbar-expand-lg bg-primary bg-dark border-bottom border-light" data-aos="fade-down" data-aos-duration="1500">
-    <div className='container yo'>  
-      <div className="container-fluid ">
-        <a id="logo" className="navbar-brand position-absolute " href="#"><img  src={require('../assets/logo4.png')} height="80"width="170" alt=""></img> <span id="logoH"><img  src={require('../assets/logo_head 2.png')} height="60"width="300" alt=""></img></span></a>
-        
-        
-        
-        
-        
-        
-        
-        <button className="navbar-toggler navbar-dark" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
-          <span className="navbar-toggler-icon navbar-light"></span>
-        </button>
-        <div className="collapse navbar-collapse justify-content-around" id="navbarSupportedContent">
-          <ul className="navbar-nav  ">
-            <li className="nav-item homel">
-              <Link to="/" className="nav-link Link2">Home</Link>
-            </li>
-            <li className="nav-item" id="hover">
-              <Link className="nav-link Link2" to="/second">Destination Digging</Link>
-            </li>
-            <li className="nav-item">
-              <Link className="nav-link Link2" to="/music">Music Player</Link>
-            </li>
-            <li className="nav-item">
-              <a className="nav-link Link2" href="https://www.booking.com/">Bookings</a>
-            </li>
-            <li className="nav-item">
-              <a className="nav-link" href="#Footer">Contact Us</a>
-            </li>
-            <li className="nav-item">
-              <Link className="nav-link Link2" to="/feedback">Feedback</Link>
-            </li>
-          </ul>
-
-
-        
-    <div className="d-flex align-items-right">
-
-   
-
-     
-      <div className="dropdown">
-        <a
-          className="text-reset me-3 dropdown-toggle hidden-arrow"
-          href="#"
-          id="navbarDropdownMenuLink"
-          role="button"
-          data-bs-toggle="dropdown"
-          aria-expanded="false"
-        >
-          <i className="fas fa-bell"></i>
-          <span className="badge rounded-pill badge-notification bg-danger">1</span>
-        </a>
-       
-        
-       
-      </div>
-     
-      <div className="dropdown">
-        <a
-          className="dropdown-toggle d-flex align-items-center hidden-arrow"
-          href="#"
-          id="navbarDropdownMenuAvatar"
-          role="button"
-          data-bs-toggle="dropdown"
-          aria-expanded="false"
-        >
-          <img
-            src="https://mdbcdn.b-cdn.net/img/new/avatars/2.webp"
-            className="rounded-circle"
-            height="40"
-            alt="Black and White Portrait of a Man"
-            loading="lazy"
-          />
-        </a>
-        <ul
-          className="dropdown-menu dropdown-menu-end"
-          aria-labelledby="navbarDropdownMenuAvatar"
-        >
-          
-        </ul>
-      </div>
-    </div>
-   
+    <nav className="safari-nav" aria-label="Main navigation">
+      <Link className="safari-brand" to="/" onClick={close} aria-label="Travel Safari home">
+        <img className="safari-logo" src={require('../assets/logo4.png')} alt="" />
+        <img className="safari-wordmark" src={require('../assets/logo_head 2.png')} alt="Travel Safari" />
+      </Link>
+      <button type="button" className="safari-menu-toggle" aria-label="Toggle navigation" aria-expanded={open} aria-controls="safari-links" onClick={() => setOpen(!open)}>
+        <i className={open ? 'fas fa-times' : 'fas fa-bars'} aria-hidden="true" />
+      </button>
+      <div id="safari-links" className={'safari-links' + (open ? ' is-open' : '')}>
+        <Link to="/" onClick={close} aria-current={pathname === '/' ? 'page' : undefined}>Home</Link>
+        <Link to="/second" onClick={close} aria-current={pathname === '/second' ? 'page' : undefined}>Destination Digging</Link>
+        <Link to="/music" onClick={close}>Music Player</Link>
+        <a href="https://www.booking.com/" onClick={close}>Bookings</a>
+        <a href="#Footer" onClick={close}>Contact Us</a>
+        <Link to="/feedback" onClick={close}>Feedback</Link>
+        <div className="safari-nav-actions">
+          <span className="safari-notification" aria-label="1 notification"><i className="fas fa-bell" aria-hidden="true" /><span>1</span></span>
+          <img src="https://mdbcdn.b-cdn.net/img/new/avatars/2.webp" alt="Profile avatar" />
         </div>
       </div>
-      </div>
     </nav>
-      )
+  );
 }

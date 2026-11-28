@@ -1,7 +1,7 @@
 {
   "rewrites": [
     {
-      "source": "/((?!static/|.*\\.).*)",
+      "source": "/((?!static/|artists/|.*\\.).*)",
       "destination": "/index.html"
     }
   ]

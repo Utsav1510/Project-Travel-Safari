@@ -30,7 +30,7 @@ export default function Mp() {
     <span id="favourites"><a href="#Favourites">Favourites</a></span>
     {/* ######################## LINKS ##################### */}
     <div id="links" className="links display-flex" style={{}}>
-      <marquee scrollamount={10}>
+      <div className="music-nav-scroll">
         <ul className="ul-header-links">
           <li>
             <a href="#music-genres">Music Genres</a>
@@ -48,7 +48,7 @@ export default function Mp() {
             <a href="#latest-releases-container">Latest Releases</a>
           </li>
         </ul>
-      </marquee>
+      </div>
     </div>
     {/* ######################### Header-right ########################## */}
     <div className="header-right display-flex">
@@ -83,27 +83,27 @@ export default function Mp() {
           </h2>
         </div>
         <div className="genre-image">
-          <a href="#toBeDone"><img className="image-hover" id="genre-img-1" src="https://i.pinimg.com/564x/7f/0d/6d/7f0d6d07c9a95d4839310d690af37e2a.jpg" /><div id="play-hover">
+          <a href="#toBeDone"><img className="image-hover" id="genre-img-1" src="https://i.pinimg.com/564x/7f/0d/6d/7f0d6d07c9a95d4839310d690af37e2a.jpg" /><div className="play-hover">
               <i className="fas fa-play" />
             </div></a>
         </div>
         <div className="genre-image ">
-          <a href="#toBeDone"><img className="image-hover" id="genre-img-2" src="https://i.pinimg.com/originals/1f/9c/b7/1f9cb7cf2ebcbd8d9f0d546d4bf389bb.jpg" /><div id="play-hover">
+          <a href="#toBeDone"><img className="image-hover" id="genre-img-2" src="https://i.pinimg.com/originals/1f/9c/b7/1f9cb7cf2ebcbd8d9f0d546d4bf389bb.jpg" /><div className="play-hover">
               <i className="fas fa-play" />
             </div></a>
         </div>
         <div className="genre-image">
-          <a href="#toBeDone"><img className="image-hover" id="genre-img-3" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT86S3ZvqyEYQ3XcDL8Hag8YnrWKvsVTp-7Qg&usqp=CAU" /><div id="play-hover">
+          <a href="#toBeDone"><img className="image-hover" id="genre-img-3" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT86S3ZvqyEYQ3XcDL8Hag8YnrWKvsVTp-7Qg&usqp=CAU" /><div className="play-hover">
               <i className="fas fa-play" />
             </div></a>
         </div>
         <div className="genre-image">
-          <a href="#toBeDone"><img className="image-hover" id="genre-img-4" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQezY-KRQfOnGH9bMQZg81l9lZsCbLZOBsdEg&usqp=CAU" /><div id="play-hover">
+          <a href="#toBeDone"><img className="image-hover" id="genre-img-4" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQezY-KRQfOnGH9bMQZg81l9lZsCbLZOBsdEg&usqp=CAU" /><div className="play-hover">
               <i className="fas fa-play" />
             </div></a>
         </div>
         <div className="genre-image">
-          <a href="#toBeDone"><img className="image-hover" id="genre-img-5" src="https://i.pinimg.com/474x/8b/92/f2/8b92f2d01539b34bb2ffde603ddb4b80.jpg" /><div id="play-hover">
+          <a href="#toBeDone"><img className="image-hover" id="genre-img-5" src="https://i.pinimg.com/474x/8b/92/f2/8b92f2d01539b34bb2ffde603ddb4b80.jpg" /><div className="play-hover">
               <i className="fas fa-play" />
             </div></a>
         </div>
@@ -116,7 +116,7 @@ export default function Mp() {
         <div className="popular-releases-sub-container display-flex">
           <div className="popular-releases">
             <a href="#toBeDone"><img id="popular-img-release-1" className="image-hover" src="https://i.pinimg.com/originals/5d/a3/c1/5da3c18a6a710237be5ee94288809a25.jpg" />
-              <div id="play-hover">
+              <div className="play-hover">
                 <i className="fas fa-play" />
               </div>
             </a>
@@ -182,7 +182,7 @@ export default function Mp() {
         <div className="popular-releases-sub-container display-flex">
           <div className="popular-releases">
             <a href="#toBeDone"><img id="popular-img-release-1" className="image-hover" src="https://i.pinimg.com/564x/e7/5e/d3/e75ed3db0db7f67b40108f3d823f6988.jpg" />
-              <div id="play-hover">
+              <div className="play-hover">
                 <i className="fas fa-play" />
               </div>
             </a>
@@ -248,7 +248,7 @@ export default function Mp() {
         <div className="popular-releases-sub-container display-flex">
           <div className="popular-releases">
             <a href="#toBeDone"><img id="popular-img-release-1" className="image-hover" src="https://headlineplanet.com/home/wp-content/uploads/2020/08/BTS-Dynamite-Group-1-scaled-e1597245051898-758x983.jpg" />
-              <div id="play-hover">
+              <div className="play-hover">
                 <i className="fas fa-play" />
               </div>
             </a>
@@ -314,7 +314,7 @@ export default function Mp() {
         <div className="popular-releases-sub-container display-flex">
           <div className="popular-releases">
             <a href="#toBeDone"><img id="popular-img-release-1" className="image-hover" src={require("./Images/blackpink___how_you_like_that.jpg" )}/>
-              <div id="play-hover">
+              <div className="play-hover">
                 <i className="fas fa-play" />
               </div>
             </a>
@@ -380,7 +380,7 @@ export default function Mp() {
         <div className="popular-releases-sub-container display-flex">
           <div className="popular-releases">
             <a href="#toBeDone"><img id="popular-img-release-1" className="image-hover" src="https://upload.wikimedia.org/wikipedia/en/thumb/1/1d/24kGoldn_-_Mood_Remix.png/220px-24kGoldn_-_Mood_Remix.png" />
-              <div id="play-hover">
+              <div className="play-hover">
                 <i className="fas fa-play" />
               </div>
             </a>
@@ -450,18 +450,18 @@ export default function Mp() {
           </div>
           <div className="artist-image image-container ">
             <figure>
-              <a target="_blank" href="SINGLE PLAYLIST SCREENS-popular artist onclick htmls/popular-artist-onlick-justin-bieber.html"><img className="image-hover" id="artist-img-1" src={require('./Images/justin bieber.png')}/>
-                <div id="play-hover">
+              <a target="_blank" rel="noopener noreferrer" href="/artists/popular-artist-onlick-justin-bieber.html"><img className="image-hover" id="artist-img-1" src={require('./Images/justin bieber.png')}/>
+                <div className="play-hover">
                   <i className="fas fa-play" />
                 </div>	
               </a>
-              <figcaption>Jusitn Bieber</figcaption>
+              <figcaption>Justin Bieber</figcaption>
             </figure>
           </div>
           <div className="artist-image image-container ">
             <figure>
-              <a target="_blank" href="SINGLE PLAYLIST SCREENS-popular artist onclick htmls/popular-artist-onlick-ed-sheeran.html"><img className="image-hover" id="artist-img-1" src={require('./Images/ed sheeran.jpg')}/>
-                <div id="play-hover">
+              <a target="_blank" rel="noopener noreferrer" href="/artists/popular-artist-onlick-ed-sheeran.html"><img className="image-hover" id="artist-img-2" src={require('./Images/ed sheeran.jpg')}/>
+                <div className="play-hover">
                   <i className="fas fa-play" />
                 </div>	
               </a>
@@ -473,8 +473,8 @@ export default function Mp() {
 
           {/* <div className="artist-image image-container ">
             <figure>
-              <a target="_blank" href="SINGLE PLAYLIST SCREENS-popular artist onclick htmls/popular-artist-onlick-ed-sheeran.html" src={require('./Images/ed sheeran.jpg')}>
-                <div id="play-hover">
+              <a target="_blank" rel="noopener noreferrer" href="/artists/popular-artist-onlick-ed-sheeran.html" src={require('./Images/ed sheeran.jpg')}>
+                <div className="play-hover">
                   <i className="fas fa-play" />
                 </div>	
               </a>
@@ -483,8 +483,8 @@ export default function Mp() {
           </div> */}
           <div className="artist-image image-container ">
             <figure>
-              <a target="_blank" href="SINGLE PLAYLIST SCREENS-popular artist onclick htmls/popular-artist-onlick-shawn-mendes.html"><img className="image-hover" id="artist-img-3" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0K1gYWZ6sn5CeBj6XjI3AWGra327CiCzAwA&usqp=CAU" />
-                <div id="play-hover">
+              <a target="_blank" rel="noopener noreferrer" href="/artists/popular-artist-onlick-shawn-mendes.html"><img className="image-hover" id="artist-img-3" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0K1gYWZ6sn5CeBj6XjI3AWGra327CiCzAwA&usqp=CAU" />
+                <div className="play-hover">
                   <i className="fas fa-play" />
                 </div>	
               </a>
@@ -493,8 +493,8 @@ export default function Mp() {
           </div>
           <div className="artist-image image-container ">
             <figure>
-              <a target="_blank" href="SINGLE PLAYLIST SCREENS-popular artist onclick htmls/popular-artist-onlick-bruno-mars.html"><img className="image-hover" id="artist-img-4" src={require('./Images/brunoMars.jpg')} />
-                <div id="play-hover">
+              <a target="_blank" rel="noopener noreferrer" href="/artists/popular-artist-onlick-bruno-mars.html"><img className="image-hover" id="artist-img-4" src={require('./Images/brunoMars.jpg')} />
+                <div className="play-hover">
                   <i className="fas fa-play" />
                 </div>	
               </a>
@@ -503,8 +503,8 @@ export default function Mp() {
           </div>
           <div className="artist-image image-container ">
             <figure>
-              <a target="_blank" href="SINGLE PLAYLIST SCREENS-popular artist onclick htmls/popular-artist-onlick-selena-gomez.html"><img className="image-hover" id="artist-img-5" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZjaa4LKxAQMwhJPU_M5VDmOJiqvLd2XAiAg&usqp=CAU" />
-                <div id="play-hover">
+              <a target="_blank" rel="noopener noreferrer" href="/artists/popular-artist-onlick-selena-gomez.html"><img className="image-hover" id="artist-img-5" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZjaa4LKxAQMwhJPU_M5VDmOJiqvLd2XAiAg&usqp=CAU" />
+                <div className="play-hover">
                   <i className="fas fa-play" />
                 </div>	
               </a>
@@ -520,7 +520,7 @@ export default function Mp() {
           <div>
             <a href="#toBeDone">
               <img src={require("./Images/red-butterfly.png")} className="border-radius -50 image-hover" />
-              <div id="play-hover">
+              <div className="play-hover">
                 <i className="fas fa-play" />
               </div>
             </a>
@@ -528,7 +528,7 @@ export default function Mp() {
           <div>
             <a href="#toBeDone">
               <img src={require("./Images/retro.png")} className="border-radius -50 image-hover" />
-              <div id="play-hover">
+              <div className="play-hover">
                 <i className="fas fa-play" />
               </div>
             </a>
@@ -536,7 +536,7 @@ export default function Mp() {
           <div>
             <a href="#toBeDone">
               <img src={require("./Images/chill.png")} className="border-radius -50 image-hover" />
-              <div id="play-hover">
+              <div className="play-hover">
                 <i className="fas fa-play" />
               </div>
             </a>
@@ -544,7 +544,7 @@ export default function Mp() {
           <div>
             <a href="#toBeDone">
               <img src={require("./Images/Rock.png")} className="border-radius -50 image-hover" />
-              <div id="play-hover">
+              <div className="play-hover">
                 <i className="fas fa-play" />
               </div>
             </a>
@@ -552,7 +552,7 @@ export default function Mp() {
           <div>
             <a href="#toBeDone">
               <img src={require("./Images/selena gomez.png")} className="border-radius -50 image-hover" />
-              <div id="play-hover">
+              <div className="play-hover">
                 <i className="fas fa-play" />
               </div>
             </a>
@@ -566,7 +566,7 @@ export default function Mp() {
           <div className="music-type-image-container">
             <a href="#toBeDone">
               <img className=" image-hover music-type-image" src={require("./Images/PARTY.png")} />
-              <div id="play-hover">
+              <div className="play-hover">
                 <i className="fas fa-play" />
               </div>
             </a>
@@ -574,7 +574,7 @@ export default function Mp() {
           <div className="music-type-image-container">
             <a href="#toBeDone">
               <img className="image-hover music-type-image" src={require("./Images/electronic-music.png")} />
-              <div id="play-hover">
+              <div className="play-hover">
                 <i className="fas fa-play" />
               </div>
             </a>
@@ -582,7 +582,7 @@ export default function Mp() {
           <div className="music-type-image-container">
             <a href="#toBeDone">
               <img className="image-hover music-type-image" src={require("./Images/road-trip.png")} />
-              <div id="play-hover">
+              <div className="play-hover">
                 <i className="fas fa-play" />
               </div>
             </a>
@@ -596,7 +596,7 @@ export default function Mp() {
           <div className="latest-releases">
             <figure>
               <a href="#toBeDone"><img className="image-hover" src="https://direct.rhapsody.com/imageserver/images/alb.463170373/500x500.jpg" />
-                <div id="play-hover">
+                <div className="play-hover">
                   <i className="fas fa-play" />
                 </div>
               </a>
@@ -608,7 +608,7 @@ export default function Mp() {
           <div className="latest-releases">
             <figure>
               <a href="#toBeDone"><img className="image-hover" src="https://pbs.twimg.com/media/EicBdpBU4AIB0Qv?format=jpg&name=900x900" />
-                <div id="play-hover">
+                <div className="play-hover">
                   <i className="fas fa-play" />
                 </div>
               </a>
@@ -621,7 +621,7 @@ export default function Mp() {
             <figure>
               <a href="#toBeDone">
                 <img className="image-hover" src="https://i.pinimg.com/736x/75/d6/e5/75d6e50718ff034f8c6457d078cb1f61.jpg" />
-                <div id="play-hover">
+                <div className="play-hover">
                   <i className="fas fa-play" />
                 </div>
               </a>
@@ -635,7 +635,7 @@ export default function Mp() {
             <figure>
               <a href="#toBeDone">
                 <img className="image-hover" src={require("./Images/becky-hill.jpg")} />
-                <div id="play-hover">
+                <div className="play-hover">
                   <i className="fas fa-play" />
                 </div>
               </a>
@@ -649,7 +649,7 @@ export default function Mp() {
             <figure>
               <a href="#toBeDone">
                 <img className="image-hover" src={require("./Images/i am on top.jpg")} />
-                <div id="play-hover">
+                <div className="play-hover">
                   <i className="fas fa-play" />
                 </div>
               </a>
